@@ -6,10 +6,11 @@ A consolidated review of what five departments (Operations, Partnerships & Resou
 
 ## Open it
 
-- **Presentation (use this one):** https://johnessien.github.io/speech-day-week-review/
-- **How-to guide:** https://johnessien.github.io/speech-day-week-review/guide.html
+- **Presentation (use this one):** https://johnluv.github.io/speech-day-week-review/
+- **How-to guide:** https://johnluv.github.io/speech-day-week-review/guide.html
+- **PowerPoint version (with speaker notes):** [Speech_Day_Week_Performance_Review.pptx](Speech_Day_Week_Performance_Review.pptx)
 
-Both open in any browser. You do not need a GitHub account.
+The presentation opens in any browser. You do not need a GitHub account.
 
 ## Quick controls
 
@@ -27,5 +28,6 @@ Both open in any browser. You do not need a GitHub account.
 |---|---|
 | `index.html` | **The main presentation** (29 slides, self-contained) |
 | `guide.html` | How to use the presentation |
+| `Speech_Day_Week_Performance_Review.pptx` | PowerPoint copy, with speaker notes |
 
 Prepared by John Kaku Etwi Essien, Project Manager, MOBA Secretariat.
